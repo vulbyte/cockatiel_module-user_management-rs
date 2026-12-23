@@ -1,0 +1,10 @@
+/target/
+config.json
+.env
+.env.local
+*.db*
+*.log
+*.pem
+*.key
+state.json
+.DS_Store

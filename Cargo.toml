@@ -1,0 +1,17 @@
+[package]
+name = "cockatiel_user_management"
+version = "0.1.0"
+edition = "2021"
+description = "Cockatiel module — user inspection and user color commands (!user info / !user set color)"
+license = "GPL-2.0"
+
+[dependencies]
+cockatiel-client = { path = "../../cockatiel_lib/rust/cockatiel-client" }
+tokio = { version = "1.38", features = ["full"] }
+tokio-tungstenite = "0.24"
+futures-util = "0.3"
+prost = "0.14"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
